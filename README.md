@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b170.zip](releases/agents-of-claude-world-b170.zip) (latest: Build 170: double pixel quality at the same on-screen scale. Every creature, world boss, Agent body, armour piece and held item is now drawn at native 2x; all 133 monsters and world bosses are hand-drawn, plus 20 of 28 mounts (the rest use a 2x remaster for now). Sprites have room to show larger weapons without clipping. No rules change.)
+- [agents-of-claude-world-b171.zip](releases/agents-of-claude-world-b171.zip) (latest: Build 171: the Forge card of a dungeon set piece now says why it cannot ascend and where a higher item level comes from.)
+- [agents-of-claude-world-b170.zip](releases/agents-of-claude-world-b170.zip)
 - [agents-of-claude-world-b169.zip](releases/agents-of-claude-world-b169.zip)
 - [agents-of-claude-world-b168.zip](releases/agents-of-claude-world-b168.zip)
 - [agents-of-claude-world-b167.zip](releases/agents-of-claude-world-b167.zip)
