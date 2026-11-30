@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b169.zip](releases/agents-of-claude-world-b169.zip) (latest: Build 169: characters hold their weapons (a hand rig with real attack and cast poses), every weapon, off-hand and armour weight redrawn, world bosses with their own large art)
+- [agents-of-claude-world-b170.zip](releases/agents-of-claude-world-b170.zip) (latest: Build 170: double pixel quality at the same on-screen scale. Every creature, world boss, Agent body, armour piece and held item is now drawn at native 2x; all 133 monsters and world bosses are hand-drawn, plus 20 of 28 mounts (the rest use a 2x remaster for now). Sprites have room to show larger weapons without clipping. No rules change.)
+- [agents-of-claude-world-b169.zip](releases/agents-of-claude-world-b169.zip)
 - [agents-of-claude-world-b168.zip](releases/agents-of-claude-world-b168.zip)
 - [agents-of-claude-world-b167.zip](releases/agents-of-claude-world-b167.zip)
 - [agents-of-claude-world-b166.zip](releases/agents-of-claude-world-b166.zip)

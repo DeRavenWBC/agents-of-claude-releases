@@ -1,8 +1,8 @@
 {
-  "build": 169,
-  "zip": "releases/agents-of-claude-world-b169.zip",
-  "sha256": "2c6ef2d2d3ac2c668c0ad8f851a60a6217f2a49f8c80a36c05d8211f092c1881",
-  "at": "2026-11-27T12:56:30.965Z",
-  "notes": "Build 169: characters hold their weapons (a hand rig with real attack and cast poses), every weapon, off-hand and armour weight redrawn, world bosses with their own large art",
+  "build": 170,
+  "zip": "releases/agents-of-claude-world-b170.zip",
+  "sha256": "611a4b1a2dc550bf49559c3d29052885aaf916463254a513e1233bde7dd7b46a",
+  "at": "2026-11-30T05:48:48.351Z",
+  "notes": "Build 170: double pixel quality at the same on-screen scale. Every creature, world boss, Agent body, armour piece and held item is now drawn at native 2x; all 133 monsters and world bosses are hand-drawn, plus 20 of 28 mounts (the rest use a 2x remaster for now). Sprites have room to show larger weapons without clipping. No rules change.",
   "minPlugin": null
 }
