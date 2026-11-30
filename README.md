@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b171.zip](releases/agents-of-claude-world-b171.zip) (latest: Build 171: the Forge card of a dungeon set piece now says why it cannot ascend and where a higher item level comes from.)
+- [agents-of-claude-world-b172.zip](releases/agents-of-claude-world-b172.zip) (latest: Build 172: a secret quest that transforms a worn item (The Thaw and others) now changes it everywhere; players whose reward reverted get it back once on load.)
+- [agents-of-claude-world-b171.zip](releases/agents-of-claude-world-b171.zip)
 - [agents-of-claude-world-b170.zip](releases/agents-of-claude-world-b170.zip)
 - [agents-of-claude-world-b169.zip](releases/agents-of-claude-world-b169.zip)
 - [agents-of-claude-world-b168.zip](releases/agents-of-claude-world-b168.zip)
