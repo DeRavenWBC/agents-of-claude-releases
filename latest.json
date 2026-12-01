@@ -1,8 +1,8 @@
 {
-  "build": 175,
-  "zip": "releases/agents-of-claude-world-b175.zip",
-  "sha256": "610766506f8a894423e784b5765289fd419dc75fb1fce9a83cdf3af7925769f4",
-  "at": "2026-12-01T08:04:58.319Z",
-  "notes": "Build 175: eight named weapons hand-drawn at 2× (Grubnose's Cleaver, Sunforged Oathblade, Fangs of the New Moon, Wyvernstring, Staff of the Last Page, Lich's Last Word, Thunderclap Carbine, Scepter of First Light).",
+  "build": 176,
+  "zip": "releases/agents-of-claude-world-b176.zip",
+  "sha256": "4560b2cd10c40afc6698aeb9b2dcfb6b0e4b40b7756f9ae2b0aab17b943512c2",
+  "at": "2026-12-01T08:17:36.625Z",
+  "notes": "Build 176: every named weapon (49) is now hand-drawn at 2×.",
   "minPlugin": null
 }
