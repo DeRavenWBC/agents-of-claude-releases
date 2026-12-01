@@ -1,8 +1,8 @@
 {
-  "build": 174,
-  "zip": "releases/agents-of-claude-world-b174.zip",
-  "sha256": "8cf07aed6fb505ba965f1f297e333104c9a4197857dd8a05bd24c8b7b2a1de2a",
-  "at": "2026-12-01T07:27:43.501Z",
-  "notes": "Build 174: the last three mounts hand-drawn at 2× (frostmane elk, ink drake, storm wyrmling). Every creature, world boss and mount is now drawn by hand at double resolution.",
+  "build": 175,
+  "zip": "releases/agents-of-claude-world-b175.zip",
+  "sha256": "610766506f8a894423e784b5765289fd419dc75fb1fce9a83cdf3af7925769f4",
+  "at": "2026-12-01T08:04:58.319Z",
+  "notes": "Build 175: eight named weapons hand-drawn at 2× (Grubnose's Cleaver, Sunforged Oathblade, Fangs of the New Moon, Wyvernstring, Staff of the Last Page, Lich's Last Word, Thunderclap Carbine, Scepter of First Light).",
   "minPlugin": null
 }
