@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b178.zip](releases/agents-of-claude-world-b178.zip) (latest: Build 178: character armour (plate, leather, hide, cloth helms, chests and shoulders) and the body with race features are hand-drawn at 2×. Every sprite layer in the game is now drawn by hand at double resolution.)
+- [agents-of-claude-world-b179.zip](releases/agents-of-claude-world-b179.zip) (latest: Build 179: nine small art fixes (First Light, Erlking, Threshold, Principality, chain devil, Adversary, salamander, swan and griffin mounts))
+- [agents-of-claude-world-b178.zip](releases/agents-of-claude-world-b178.zip)
 - [agents-of-claude-world-b177.zip](releases/agents-of-claude-world-b177.zip)
 - [agents-of-claude-world-b176.zip](releases/agents-of-claude-world-b176.zip)
 - [agents-of-claude-world-b175.zip](releases/agents-of-claude-world-b175.zip)

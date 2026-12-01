@@ -1,8 +1,8 @@
 {
-  "build": 178,
-  "zip": "releases/agents-of-claude-world-b178.zip",
-  "sha256": "99f136e633e7812c3f8c66d94ee72c89443851d9650586afce073abfadaf11c3",
-  "at": "2026-12-01T08:44:41.930Z",
-  "notes": "Build 178: character armour (plate, leather, hide, cloth helms, chests and shoulders) and the body with race features are hand-drawn at 2×. Every sprite layer in the game is now drawn by hand at double resolution.",
+  "build": 179,
+  "zip": "releases/agents-of-claude-world-b179.zip",
+  "sha256": "17f416f42b12e33933321768cb11057392354425143825e357372aac39f38666",
+  "at": "2026-12-01T10:27:18.765Z",
+  "notes": "Build 179: nine small art fixes (First Light, Erlking, Threshold, Principality, chain devil, Adversary, salamander, swan and griffin mounts)",
   "minPlugin": null
 }
