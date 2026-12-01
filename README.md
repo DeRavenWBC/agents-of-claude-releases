@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b179.zip](releases/agents-of-claude-world-b179.zip) (latest: Build 179: nine small art fixes (First Light, Erlking, Threshold, Principality, chain devil, Adversary, salamander, swan and griffin mounts))
+- [agents-of-claude-world-b180.zip](releases/agents-of-claude-world-b180.zip) (latest: Build 180: named armour can have its own art; six named helms hand-drawn)
+- [agents-of-claude-world-b179.zip](releases/agents-of-claude-world-b179.zip)
 - [agents-of-claude-world-b178.zip](releases/agents-of-claude-world-b178.zip)
 - [agents-of-claude-world-b177.zip](releases/agents-of-claude-world-b177.zip)
 - [agents-of-claude-world-b176.zip](releases/agents-of-claude-world-b176.zip)

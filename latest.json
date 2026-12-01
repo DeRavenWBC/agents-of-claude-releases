@@ -1,8 +1,8 @@
 {
-  "build": 179,
-  "zip": "releases/agents-of-claude-world-b179.zip",
-  "sha256": "17f416f42b12e33933321768cb11057392354425143825e357372aac39f38666",
-  "at": "2026-12-01T10:27:18.765Z",
-  "notes": "Build 179: nine small art fixes (First Light, Erlking, Threshold, Principality, chain devil, Adversary, salamander, swan and griffin mounts)",
+  "build": 180,
+  "zip": "releases/agents-of-claude-world-b180.zip",
+  "sha256": "3083087d46534e5878a65a9c27c8342625805e9f9adc3eca591c0fb2ecdd2f98",
+  "at": "2026-12-01T10:42:04.461Z",
+  "notes": "Build 180: named armour can have its own art; six named helms hand-drawn",
   "minPlugin": null
 }
