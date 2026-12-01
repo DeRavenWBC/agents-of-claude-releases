@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b172.zip](releases/agents-of-claude-world-b172.zip) (latest: Build 172: a secret quest that transforms a worn item (The Thaw and others) now changes it everywhere; players whose reward reverted get it back once on load.)
+- [agents-of-claude-world-b173.zip](releases/agents-of-claude-world-b173.zip) (latest: Build 173: five more mounts hand-drawn at 2× (golden boar, champion's warhorse, skyfrost pegasus, bookwyrm, brass strider).)
+- [agents-of-claude-world-b172.zip](releases/agents-of-claude-world-b172.zip)
 - [agents-of-claude-world-b171.zip](releases/agents-of-claude-world-b171.zip)
 - [agents-of-claude-world-b170.zip](releases/agents-of-claude-world-b170.zip)
 - [agents-of-claude-world-b169.zip](releases/agents-of-claude-world-b169.zip)

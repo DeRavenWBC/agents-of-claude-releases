@@ -1,8 +1,8 @@
 {
-  "build": 172,
-  "zip": "releases/agents-of-claude-world-b172.zip",
-  "sha256": "becd84ffe159546e962cef0979533dda284bc3f157a3434893b3e69bfe6e603c",
-  "at": "2026-11-30T10:37:43.591Z",
-  "notes": "Build 172: a secret quest that transforms a worn item (The Thaw and others) now changes it everywhere; players whose reward reverted get it back once on load.",
+  "build": 173,
+  "zip": "releases/agents-of-claude-world-b173.zip",
+  "sha256": "727453467df5bac910692c8bda0cfe90e590de19364f51a4cdfcfab6a20ae7ad",
+  "at": "2026-12-01T07:01:25.474Z",
+  "notes": "Build 173: five more mounts hand-drawn at 2× (golden boar, champion's warhorse, skyfrost pegasus, bookwyrm, brass strider).",
   "minPlugin": null
 }
