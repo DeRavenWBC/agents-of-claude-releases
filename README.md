@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b184.zip](releases/agents-of-claude-world-b184.zip) (latest: Build 184: autopilot invites at most once an hour, snubs remembered, summoners keep their minions)
+- [agents-of-claude-world-b185.zip](releases/agents-of-claude-world-b185.zip) (latest: Build 185: sell items to the guild merchant for gold)
+- [agents-of-claude-world-b184.zip](releases/agents-of-claude-world-b184.zip)
 - [agents-of-claude-world-b183.zip](releases/agents-of-claude-world-b183.zip)
 - [agents-of-claude-world-b182.zip](releases/agents-of-claude-world-b182.zip)
 - [agents-of-claude-world-b181.zip](releases/agents-of-claude-world-b181.zip)
