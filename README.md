@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b180.zip](releases/agents-of-claude-world-b180.zip) (latest: Build 180: named armour can have its own art; six named helms hand-drawn)
+- [agents-of-claude-world-b181.zip](releases/agents-of-claude-world-b181.zip) (latest: Build 181: all 38 named helms, chests and shoulders have their own hand-drawn art)
+- [agents-of-claude-world-b180.zip](releases/agents-of-claude-world-b180.zip)
 - [agents-of-claude-world-b179.zip](releases/agents-of-claude-world-b179.zip)
 - [agents-of-claude-world-b178.zip](releases/agents-of-claude-world-b178.zip)
 - [agents-of-claude-world-b177.zip](releases/agents-of-claude-world-b177.zip)

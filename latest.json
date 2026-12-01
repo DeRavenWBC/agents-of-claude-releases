@@ -1,8 +1,8 @@
 {
-  "build": 180,
-  "zip": "releases/agents-of-claude-world-b180.zip",
-  "sha256": "3083087d46534e5878a65a9c27c8342625805e9f9adc3eca591c0fb2ecdd2f98",
-  "at": "2026-12-01T10:42:04.461Z",
-  "notes": "Build 180: named armour can have its own art; six named helms hand-drawn",
+  "build": 181,
+  "zip": "releases/agents-of-claude-world-b181.zip",
+  "sha256": "d05f7eb9993d338507eef9d5e0734b256ce4e9fd763540877d989a9e77c670a2",
+  "at": "2026-12-01T11:00:42.680Z",
+  "notes": "Build 181: all 38 named helms, chests and shoulders have their own hand-drawn art",
   "minPlugin": null
 }
