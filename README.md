@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b183.zip](releases/agents-of-claude-world-b183.zip) (latest: Build 183: riders sway with the stride; hand-drawn seated legs)
+- [agents-of-claude-world-b184.zip](releases/agents-of-claude-world-b184.zip) (latest: Build 184: autopilot invites at most once an hour, snubs remembered, summoners keep their minions)
+- [agents-of-claude-world-b183.zip](releases/agents-of-claude-world-b183.zip)
 - [agents-of-claude-world-b182.zip](releases/agents-of-claude-world-b182.zip)
 - [agents-of-claude-world-b181.zip](releases/agents-of-claude-world-b181.zip)
 - [agents-of-claude-world-b180.zip](releases/agents-of-claude-world-b180.zip)

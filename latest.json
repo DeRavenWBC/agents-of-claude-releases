@@ -1,8 +1,8 @@
 {
-  "build": 183,
-  "zip": "releases/agents-of-claude-world-b183.zip",
-  "sha256": "ca83a6f91cd9622a2d82f7e0eeae838af094c7db7da72b981df653486b482373",
-  "at": "2026-12-01T11:43:33.610Z",
-  "notes": "Build 183: riders sway with the stride; hand-drawn seated legs",
+  "build": 184,
+  "zip": "releases/agents-of-claude-world-b184.zip",
+  "sha256": "de0a0e2ecc1429c717bf67a17500aba4e290b1c2b94ef052198ecc026d4032ce",
+  "at": "2026-12-01T12:47:02.578Z",
+  "notes": "Build 184: autopilot invites at most once an hour, snubs remembered, summoners keep their minions",
   "minPlugin": null
 }
