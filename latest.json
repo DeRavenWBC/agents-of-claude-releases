@@ -1,8 +1,8 @@
 {
-  "build": 181,
-  "zip": "releases/agents-of-claude-world-b181.zip",
-  "sha256": "d05f7eb9993d338507eef9d5e0734b256ce4e9fd763540877d989a9e77c670a2",
-  "at": "2026-12-01T11:00:42.680Z",
-  "notes": "Build 181: all 38 named helms, chests and shoulders have their own hand-drawn art",
+  "build": 182,
+  "zip": "releases/agents-of-claude-world-b182.zip",
+  "sha256": "67171026587ffc724c7712bc659e7e9c5accd17f38f5ecae32c780e7012f7679",
+  "at": "2026-12-01T11:34:20.541Z",
+  "notes": "Build 182: mounted riders sit (legs astride or cross-legged, weapon stowed, hands on the reins)",
   "minPlugin": null
 }
