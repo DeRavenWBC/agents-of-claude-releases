@@ -1,8 +1,8 @@
 {
-  "build": 176,
-  "zip": "releases/agents-of-claude-world-b176.zip",
-  "sha256": "4560b2cd10c40afc6698aeb9b2dcfb6b0e4b40b7756f9ae2b0aab17b943512c2",
-  "at": "2026-12-01T08:17:36.625Z",
-  "notes": "Build 176: every named weapon (49) is now hand-drawn at 2×.",
+  "build": 177,
+  "zip": "releases/agents-of-claude-world-b177.zip",
+  "sha256": "dd5bf16819b32e3e523de5eac631cd776b2cd2e2fa990a5715dea35dde45d691",
+  "at": "2026-12-01T08:25:50.018Z",
+  "notes": "Build 177: every held item is hand-drawn at 2×: the 11 plain base weapons and all 20 off-hands (shields, tomes, daggers, totems).",
   "minPlugin": null
 }

@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b176.zip](releases/agents-of-claude-world-b176.zip) (latest: Build 176: every named weapon (49) is now hand-drawn at 2×.)
+- [agents-of-claude-world-b177.zip](releases/agents-of-claude-world-b177.zip) (latest: Build 177: every held item is hand-drawn at 2×: the 11 plain base weapons and all 20 off-hands (shields, tomes, daggers, totems).)
+- [agents-of-claude-world-b176.zip](releases/agents-of-claude-world-b176.zip)
 - [agents-of-claude-world-b175.zip](releases/agents-of-claude-world-b175.zip)
 - [agents-of-claude-world-b174.zip](releases/agents-of-claude-world-b174.zip)
 - [agents-of-claude-world-b173.zip](releases/agents-of-claude-world-b173.zip)
