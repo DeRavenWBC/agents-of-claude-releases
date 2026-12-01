@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b177.zip](releases/agents-of-claude-world-b177.zip) (latest: Build 177: every held item is hand-drawn at 2×: the 11 plain base weapons and all 20 off-hands (shields, tomes, daggers, totems).)
+- [agents-of-claude-world-b178.zip](releases/agents-of-claude-world-b178.zip) (latest: Build 178: character armour (plate, leather, hide, cloth helms, chests and shoulders) and the body with race features are hand-drawn at 2×. Every sprite layer in the game is now drawn by hand at double resolution.)
+- [agents-of-claude-world-b177.zip](releases/agents-of-claude-world-b177.zip)
 - [agents-of-claude-world-b176.zip](releases/agents-of-claude-world-b176.zip)
 - [agents-of-claude-world-b175.zip](releases/agents-of-claude-world-b175.zip)
 - [agents-of-claude-world-b174.zip](releases/agents-of-claude-world-b174.zip)
