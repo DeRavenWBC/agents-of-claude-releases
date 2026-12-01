@@ -1,8 +1,8 @@
 {
-  "build": 173,
-  "zip": "releases/agents-of-claude-world-b173.zip",
-  "sha256": "727453467df5bac910692c8bda0cfe90e590de19364f51a4cdfcfab6a20ae7ad",
-  "at": "2026-12-01T07:01:25.474Z",
-  "notes": "Build 173: five more mounts hand-drawn at 2× (golden boar, champion's warhorse, skyfrost pegasus, bookwyrm, brass strider).",
+  "build": 174,
+  "zip": "releases/agents-of-claude-world-b174.zip",
+  "sha256": "8cf07aed6fb505ba965f1f297e333104c9a4197857dd8a05bd24c8b7b2a1de2a",
+  "at": "2026-12-01T07:27:43.501Z",
+  "notes": "Build 174: the last three mounts hand-drawn at 2× (frostmane elk, ink drake, storm wyrmling). Every creature, world boss and mount is now drawn by hand at double resolution.",
   "minPlugin": null
 }
