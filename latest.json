@@ -1,8 +1,8 @@
 {
-  "build": 186,
-  "zip": "releases/agents-of-claude-world-b186.zip",
-  "sha256": "4269f794a60bbfc3b60bc5cd2a44a84ad385b1c4d1f22800ddc35b67f471db3f",
-  "at": "2026-12-02T05:36:20.070Z",
-  "notes": "Build 186: summoners (Necromancer, Tinkerer) put their raises above attack rules, so minions rise about twice as often",
+  "build": 187,
+  "zip": "releases/agents-of-claude-world-b187.zip",
+  "sha256": "f5ee1e34df9030a8d39ac6f2b3551d65e423cb1fd4ee289c8d6d5a351ca270a5",
+  "at": "2026-12-02T08:51:13.297Z",
+  "notes": "Forge: upgrade an item several levels at once",
   "minPlugin": null
 }
