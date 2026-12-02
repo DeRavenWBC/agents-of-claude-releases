@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b185.zip](releases/agents-of-claude-world-b185.zip) (latest: Build 185: sell items to the guild merchant for gold)
+- [agents-of-claude-world-b186.zip](releases/agents-of-claude-world-b186.zip) (latest: Build 186: summoners (Necromancer, Tinkerer) put their raises above attack rules, so minions rise about twice as often)
+- [agents-of-claude-world-b185.zip](releases/agents-of-claude-world-b185.zip)
 - [agents-of-claude-world-b184.zip](releases/agents-of-claude-world-b184.zip)
 - [agents-of-claude-world-b183.zip](releases/agents-of-claude-world-b183.zip)
 - [agents-of-claude-world-b182.zip](releases/agents-of-claude-world-b182.zip)
