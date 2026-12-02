@@ -38,7 +38,8 @@ unmodified from its official marketplace; only the author may change it.
 
 <!-- releases -->
 
-- [agents-of-claude-world-b187.zip](releases/agents-of-claude-world-b187.zip) (latest: Forge: upgrade an item several levels at once)
+- [agents-of-claude-world-b188.zip](releases/agents-of-claude-world-b188.zip) (latest: Faster neuron mind map on big minds)
+- [agents-of-claude-world-b187.zip](releases/agents-of-claude-world-b187.zip)
 - [agents-of-claude-world-b186.zip](releases/agents-of-claude-world-b186.zip)
 - [agents-of-claude-world-b185.zip](releases/agents-of-claude-world-b185.zip)
 - [agents-of-claude-world-b184.zip](releases/agents-of-claude-world-b184.zip)
